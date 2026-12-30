@@ -7,7 +7,7 @@ A Basic Dog Fighter but first just something to fly around at first.
 
 Time will tell. 
 
-## I spend a lot of work making flight model give me credit where credit is due.
+## I spend a lot of work making this flight model give me credit where credit is due. Thank you
 
 
 
